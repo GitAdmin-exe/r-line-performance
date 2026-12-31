@@ -1162,6 +1162,6 @@ img {
 @media (max-width: 600px) {
     .brand-logo {
         height: 48px;
-        max-width: 200px;
+        max-width: 190px;
     }
 }
