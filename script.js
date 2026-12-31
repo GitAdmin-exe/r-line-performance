@@ -1,7 +1,7 @@
 // R Line Performance — catalogue interactions
 // Replace the placeholder number below with your WhatsApp number in international format.
 // Kenya example: 2547XXXXXXXX (no +, spaces or leading zero).
-const WHATSAPP_NUMBER = "2547XXXXXXXX";
+const WHATSAPP_NUMBER = "254713100010";
 
 const menuToggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".main-nav");
