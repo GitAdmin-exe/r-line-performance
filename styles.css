@@ -1205,3 +1205,20 @@ img {
     }
 }
 
+/* PERFORMANCE INTAKES */
+.cat-intake:before {
+    background-image: url('images/performance\ intake.jpg');
+}
+
+.image-intake {
+    background-image: url('images/performance\ intake.jpg');
+}
+
+/* PERFORMANCE DOWNPIPES */
+.cat-downpipes:before {
+    background-image: url('images/downpipes.jpg');
+}
+
+.image-downpipe {
+    background-image: url('images/downpipes.jpg');
+}
