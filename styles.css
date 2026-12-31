@@ -1149,4 +1149,19 @@ img {
         grid-template-columns: 1fr;
     }
 }
+/* R LINE PERFORMANCE LOGO */
 
+.brand-logo {
+    display: block;
+    height: 65px;
+    width: auto;
+    max-width: 260px;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .brand-logo {
+        height: 48px;
+        max-width: 190px;
+    }
+}
